@@ -1,4 +1,4 @@
-# [Capstone Project (1)]
+# Capstone Project (1)
 
 <!-- WRITE THIS YOURSELF: one paragraph on what this project analyzes, for whom,
 and why it matters. Write it for a reader who has never seen the data. -->
