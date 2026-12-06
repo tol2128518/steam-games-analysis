@@ -5,7 +5,7 @@ and why it matters. Write it for a reader who has never seen the data. -->
 
 ## Analysis Question
 
-< Why does it not show all the games in the data table and why does the numbers skip from 0 to 56(for example) immediately?
+ Why does it not show all the games in the data table and why does the numbers skip from 0 to 56(for example) immediately?
 
 ## Data Sources
 
