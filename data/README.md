@@ -7,7 +7,7 @@
   https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-07-30
 * **Original data:** Steam Spy, provided by Liza Wood
 * **License:** CC0-1.0 (TidyTuesday repository license)
-* **Accessed:** <!-- FILL IN: the date you downloaded it -->
+* **Accessed:** December 1,2026
 * **Size:** 26,688 rows, 10 columns (from `df.shape` in `notebooks/analysis.ipynb`)
 
 ### Columns
