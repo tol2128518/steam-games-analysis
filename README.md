@@ -21,8 +21,6 @@
 
   Local file: `data/raw/video_games.csv`. License: CC0-1.0 (TidyTuesday repository license).
 
-See `data/README.md` for the full data description and its limits.
-
 ## How to Run This Project
 
 1. Clone or download this repository.
