@@ -3,9 +3,9 @@
 
 ## Analysis Question
 
- Why do the entries and data shown has only a specific amount of games and why arent they in order?
+ Why do the entries and data shown has only a specific amount of games?
+ 
  Why do the data shown a mess up in the years and also not in aplhabetical order?
- Why does the rows shown and the rows in the data are different or hidden?
 
  ## Ethical Question
  Is there personal information about real people in this data, or only games and companies?
