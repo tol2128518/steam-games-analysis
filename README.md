@@ -9,6 +9,7 @@
 
  ## Ethical Question
  Is there personal information about real people in this data, or only games and companies?
+
  The data only covers Steam games released 2004–2018. Who or what is left out?
 
 ## Data Sources
@@ -17,6 +18,7 @@
   (R for Data Science community); original data from Steam Spy, provided by Liza Wood.
   Accessed Date: December 2, 2026 at 3:50 pm
   https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-07-30
+
   Local file: `data/raw/video_games.csv`. License: CC0-1.0 (TidyTuesday repository license).
 
 See `data/README.md` for the full data description and its limits.
