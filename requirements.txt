@@ -1,2 +1,6 @@
-pandas
-matplotlib
+# Python package requirements for the Steam Games Analysis notebook
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+jupyterlab>=4.0
+ipykernel>=6.0
