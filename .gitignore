@@ -16,3 +16,6 @@ credentials.json
 # Large data files (over 10 MB). List each one here and say in
 # data/README.md where a reader can download it.
 # data/raw/big-file.csv
+
+# Local backup copies of the notebook (keep only notebooks/analysis.ipynb in the repo)
+notebooks/*_backup.ipynb
