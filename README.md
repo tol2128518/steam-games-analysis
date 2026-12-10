@@ -100,7 +100,9 @@ Full list: [`docs/limitations_and_bias.md`](docs/limitations_and_bias.md).
 ## AI use
 
 Claude Opus 5.5 (Anthropic) drafted the code cells in `notebooks/analysis.ipynb`. Every code cell
-names the tool on its `SOURCE` line, and every printed output starts with a `SOURCE:` label.
+names the tool on its `SOURCE` line, and every printed output starts with a `SOURCE:` label. I wrote My own notes and my 
+analysis documentation on my thinking, on my purpose, why and how i did it, my error/mistakes, and my input and output that im
+discovering and saying what it shows and why that.
 
 ## Project structure
 
