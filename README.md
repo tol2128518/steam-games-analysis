@@ -96,7 +96,6 @@ Each limitation below is connected to the evidence available in this notebook.
 Full list: [`docs/limitations_and_bias.md`](docs/limitations_and_bias.md).
 
 ## Future work
-
 * Repeat the comparison within single release years so newer, unreviewed games do not drive the totals.
 * Add a bar chart of the same coverage percents for exact comparisons.
 * Compare with a later Steam dataset collected after the April 2018 privacy change.
