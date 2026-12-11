@@ -69,14 +69,29 @@ All paths are relative to `notebooks/` (`../data/raw/`, `../output/figures/`).
 
 **Tested with:** Python 3.10, pandas 2.3.3, NumPy 2.2.6, Matplotlib 3.10.9 on Windows.
 
-## Limitations
+## Limitations and Bias
 
-* Owners are estimated ranges from Steam Spy, not exact counts.
-* Playtime covers only the two weeks before collection.
-* About 1 in 10 games has a Metascore, mostly older, pricier and more widely owned ones.
-* Missing price mixes free-to-play games with unrecorded prices.
-* Only Steam, only 2004–2018, and no player demographics.
-* Group differences and correlations are descriptive, not proof of cause and effect.
+Each limitation below is connected to the evidence available in this notebook.
+
+**Platform and Time Period**: This data set represents Steam games published between 2004-2018. The data does not include console games, mobile games, games on other PC storefronts, or any Steam game published after 2018.
+
+**Estimated Ownership**: The owners field has a range of estimated owners instead of an exact number of owners. While these large ranges are good to compare against other developers, they do not allow us to provide an estimate of total owners nor do we have enough information to rank games on a per-game basis.
+
+**Missing Metascores**: 23,838 out of 26,688 (89.3%) original records do not have Metascore. The reviewed sample consists of 2,850 original records (2,849 after removing the three untitled records). Bias table indicates that reviewed games differ significantly from the complete cleaned data set: the median release year was 2014 as opposed to 2017; median price was 14.99 as opposed to 5.99; and, 82.9% as opposed to 32.8% of the reviewed games had estimated owner count exceeding 20,000. Therefore, the Metascore average represents games that were scored, but does not represent all Steam games.
+
+**Play time reference period**: The averages and medians for playtime represent the previous 14 days before the source data was obtained. A value of zero indicates that no playtime was recorded during that 14-day measurement period. It does not mean that the game has never been played during its existence. Missing playtime values are treated separately and are not automatically interpreted as zero.
+
+**Missing Price**: We will assume that missing prices are not zero. There were 3,095 missing prices in our initial sample of data. It is possible that some missing prices were for free-to-play titles. Thus, the category of "missing price" may represent a number of factors contributing to the unavailability of price information.
+
+**History of unevenness**: The number of game records by release year increases significantly, from 53 games released in 2004 to 8,845 games released in 2018. This uneven distribution means that later release years contribute substantially more records to the dataset and can heavily influence overall statistics. Therefore, comparisons across years should account for differences in the number of records available for each year.
+
+**Duplicated Titles**: Repeated game titles do not automatically indicate duplicate records because different entries may represent separate records. Since the analysis did not identify any exact duplicate rows, repeated game titles were retained in the cleaned dataset. I chose to preserve them because removing records without clear, defensible criteria could result in deleting valid information.
+
+**Limited player-level demographic data**: the provided dataset does not have sufficient individual player-level demographic data to compare results based upon factors such as age, sex, geography, etc.
+
+**Association is not causation**: The differences among owner groups and the correlation between the price of a game and its amount of time played are examples of associations. These associations describe how two variables relate to each other, but they do not show why there are differences or that one variable causes changes in the other.
+
+**Sampling and source limitations**: Owner counts and coverage are affected by Steam Spy's estimation process and its past data gathering practices. Therefore, the analysis of this data set is a presentation of what can be learned about the gaming industry from it, but not a total census of all gamers.
 
 Full list: [`docs/limitations_and_bias.md`](docs/limitations_and_bias.md).
 
