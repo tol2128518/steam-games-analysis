@@ -32,16 +32,21 @@ Answered in [`data/README.md`](data/README.md#ethics) and in the notebook's
 
 ## Key findings
 
-* **`number` is not an ID.** It restarts at 1 in every release year with no gaps, which is why the
-  row order and `number` do not match.
-* **Most games have very few owners.** 67.2% of cleaned games (17,921) are in the 0–20,000 range;
-  1.1% (298) have 2 million or more.
-* **Review data favors popular games.** 65.4% of 2M+ owner games have a Metascore, compared with
-  2.7% of games under 20,000 owners. Overall, 89.3% of original records have no Metascore.
-* **Playtime is mostly zero because it covers only two weeks.** 96.5% of original records show 0
-  average playtime; only 710 cleaned games (2.7%) have both a price and a median playtime above 0.
-* **A missing price is not $0.** No game has a price of exactly 0, and well-known free-to-play games
-  have a missing price, so missing prices were kept missing.
+
+## Key Findings
+
+* The "number column" is not a unique identifier for games. It starts over every time there's a game released in a given year. As such, you cannot use this column to uniquely identify games in your full data set. Therefore, the original row order of your data set does not always align with the number column.
+
+* The majority of Steam games within this dataset have very small amounts of estimated owners. There are 26,685 games that were cleaned up for analysis, and out of those games, 17,921 (67.2%) fell into the Under 20k estimated owner group. Conversely, there were only 298 games (1.1%) that fell into the 2M+ group. The results show that the majority of games are concentrated in the smallest ownership group.
+
+* The likelihood of having a Metascore on a game increases significantly as its estimated ownership increases. While only 2.7 percent of the games in the Under 20k ownership category had Metascores, 65.4 percent of the games in the 2M+ ownership category did. Out of the 26,688 total original record entries, there were 23,838 entries that lacked Metascores (89.3%). This suggests that reviews are not equally accessible to all ownership categories and that the games that are being reviewed do not necessarily represent the entire population of games.
+
+* Average playtime over the last 2 weeks is not indicative of overall lifetime play. The data reflects playtime for the two weeks prior to collection of the data. Of all records analyzed, about 96.5% had no reported average playtime. The positive average playtime increases as the ownership group size increases; the percent of individuals with positive average playtime increases from 0.2 percent in the Under 20k group to 63.5 percent in the 2M+ group. Additionally, only 710 clean games (2.7 percent) have both a listed price and median playtime, and these are the only games included in the Price vs. Playtime Scatter Plot.
+
+* Just because there isn't a price listed for a game doesn't mean it is being sold for free ($0). All games within the cleaned data set do not list a price of exactly zero. Many popular free-to-play games such as Team Fortress 2, Dota 2, Counter-Strike: Global Offensive, Warframe, and Path of Exile are missing their prices in this data set. In addition, as estimated ownership of games increases, so too does the frequency of missing prices; 7.8 percent of games in the under 20 thousand category are missing prices while 34.9 percent of games in the two million or greater category are missing prices. Since the data set doesn't provide reasons for why some games are missing prices, I chose to preserve these missing values instead of assuming that they are zero.
+
+* Conclusion: The majority of all steam games released between 2004 and 2018 fall into the lowest estimated ownership group. As ownership increases, games are associated with higher rates of metascore availability, increased positive recent play time and larger percentages of missing price data. This indicates that there are differences in data availability based on ownership group. This is an association found in the historical data, not evidence of cause-and-effect relationships, nor does it apply to all steam games.
+
 
 ## Charts
 
