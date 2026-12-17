@@ -32,9 +32,6 @@ Answered in [`data/README.md`](data/README.md#ethics) and in the notebook's
 
 ## Key findings
 
-
-## Key Findings
-
 * The "number column" is not a unique identifier for games. It starts over every time there's a game released in a given year. As such, you cannot use this column to uniquely identify games in your full data set. Therefore, the original row order of your data set does not always align with the number column.
 
 * The majority of Steam games within this dataset have very small amounts of estimated owners. There are 26,685 games that were cleaned up for analysis, and out of those games, 17,921 (67.2%) fell into the Under 20k estimated owner group. Conversely, there were only 298 games (1.1%) that fell into the 2M+ group. The results show that the majority of games are concentrated in the smallest ownership group.
