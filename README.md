@@ -13,6 +13,7 @@ inspects the structure and quality of the data, cleans a separate copy, and test
 
 **How are Steam games from 2004–2018 distributed across estimated ownership groups, and how does the
 availability of Metascores, recent playtime, and price information differ across those groups?**
+
 **A: The full answer, with counts and percentages for each owner group, is in the **Analysis question** section of [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb), after the three charts. Key findings are summarized below.**
 
 ## Starting research questions:
